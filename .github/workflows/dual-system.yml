@@ -21,10 +21,6 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: dual-system-${{ github.ref }}-${{ inputs.page_size }}
-  cancel-in-progress: false
-
 jobs:
   images:
     runs-on: macos-26
